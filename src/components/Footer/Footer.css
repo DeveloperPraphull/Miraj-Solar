@@ -1,6 +1,6 @@
 /* ===== FOOTER BASE ===== */
 .footer {
-  background-color: #0f172a;
+  background-color: #2e3137;
   color: #ffffff;
   padding: 2rem 1rem;
   font-family: 'Arial', sans-serif;
@@ -37,7 +37,7 @@
 }
 
 .footer-logo p {
-  margin-top: 0.5rem;
+  margin-top: -1rem;
   font-size: 1rem;
 }
 

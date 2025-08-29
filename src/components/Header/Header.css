@@ -8,13 +8,14 @@
 
 /* Navbar Base */
 .navbar {
+  height: 3rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px 24px;
-  background-color: #fff;
+  background-color: #2e3137;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  font-family: 'Fangsong', serif;
+  /* font-family: 'Fangsong', serif; */
   position: relative;
   z-index: 10;
 }
@@ -25,6 +26,10 @@
   align-items: center;
   font-size: 22px;
   font-weight: bold;
+}
+
+.logo a {
+  text-decoration: none;
 }
 
 .logo h2 {
@@ -39,6 +44,7 @@
 .menu-icon {
   display: none;
   font-size: 26px;
+  color: #e7ede0;
   cursor: pointer;
 }
 
@@ -60,7 +66,7 @@
 
 .nav-links a {
   text-decoration: none;
-  color: var(--font-color);
+  color: #668d39;
   transition: color 0.3s ease;
 }
 
@@ -77,13 +83,14 @@
   position: absolute;
   top: 100%;
   left: 0;
-  background: #fff;
+  background: #5e5c5c;
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
   list-style: none;
   padding: 10px 0;
   border-radius: 5px;
   min-width: 180px;
   display: none;
+ 
   z-index: 999;
 }
 

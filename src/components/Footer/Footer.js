@@ -25,8 +25,8 @@ const Footer = () => {
           <ul>
             {[
               { name: "ABOUT US", link: "/AboutPage" },
-              { name: "CONTACT US", link: "/contactus" },
-              { name: "SOLAR CALCULATOR", link: "/solar-calculator" },
+              // { name: "CONTACT US", link: "/contactus" },
+              // { name: "SOLAR CALCULATOR", link: "/solar-calculator" },
               { name: "SOLAR PANEL FOR HOME", link: "/Residencal" },
               { name: "SOLAR PANEL FOR BUSINESS", link: "/Commercial" },
               { name: "SOLAR PANEL FOR HOUSING SOCIETY", link: "/Society" }
@@ -58,10 +58,10 @@ const Footer = () => {
           </p>
 
           <div className="social-icons">
-            <Link to="https://www.facebook.com/share/14E8iV3Cw2h/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><FaFacebook /></Link>
-            <Link to="https://twitter.com" target="_blank" rel="noopener noreferrer"><FaTwitter /></Link>
+            <Link to="https://www.facebook.com/share/1ChtLgKJFm/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><FaFacebook /></Link>
+            {/* <Link to="https://twitter.com" target="_blank" rel="noopener noreferrer"><FaTwitter /></Link> */}
             <Link to="https://youtube.com" target="_blank" rel="noopener noreferrer"><FaYoutube /></Link>
-            <Link to="https://linkedin.com" target="_blank" rel="noopener noreferrer"><FaLinkedin /></Link>
+            <Link to="https://www.linkedin.com/company/miraj-solar-services-pvt-ltd/" target="_blank" rel="noopener noreferrer"><FaLinkedin /></Link>
             <Link to="https://www.instagram.com/mirajsolar__rooftopsolar?igsh=MTg3cjBrcHZjYndkaw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer"><FaInstagram /></Link>
           </div>
         </div>

@@ -1,7 +1,7 @@
 import React from 'react'
 import './Segment.css'
 import imag1 from "../assets/images/segment-homes.jpg"
-import imag2 from "../assets/images/segment-business-scaled.jpg"
+import imag2 from "../assets/images/segment-business-scaled.png"
 
 function Segment() {
     return (

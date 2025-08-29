@@ -1,8 +1,8 @@
 import React from "react";
 import "./Testimonials.css";
 import profile1 from "../assets/images/Gajendra-Shkya.jpg";
-import profile2 from "../assets/images/best-badge.png";
-import profile3 from "../assets/images/best-badge.png";
+import profile2 from "../assets/images/person.png";
+import profile3 from "../assets/images/person.png";
 
 const testimonials = [
   {

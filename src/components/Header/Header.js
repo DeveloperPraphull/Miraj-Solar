@@ -14,7 +14,9 @@ export default function Header() {
     <header className="navbar">
       {/* Logo */}
       <div className="logo">
-        <h2>Miraj$olar<span>.com</span></h2>
+         <Link to="/">
+            <h2>Miraj$olar<span>.com</span></h2>
+         </Link>
       </div>
 
       {/* Hamburger Menu */}

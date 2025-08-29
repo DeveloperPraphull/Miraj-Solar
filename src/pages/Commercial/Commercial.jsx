@@ -39,7 +39,7 @@ function Commercial() {
             name: "Vinay Vajpei",
             location: "Bhopal, Madhya Pradesh",
             feedback:
-                "Miraj Solar  installed 3kW system on my house in Hyderabad. I used to pay ₹ 2,500-3,000 before solar, and last month I paid only ₹ 300! Their after-sales is also very quick & reliable.",
+                "Miraj Solar  installed 3kW system on my house in Bhopal. I used to pay ₹ 2,500-3,000 before solar, and last month I paid only ₹ 300! Their after-sales is also very quick & reliable.",
         },
     ];
 
@@ -48,7 +48,7 @@ function Commercial() {
     const features = [
         {
             icon: experienceIcon,
-            text: "5+ Years of Experience With Pan-India Presence",
+            text: "5+ Years of Experience With Central Central-India Presence",
         },
         {
             icon: emiIcon,

@@ -21,7 +21,7 @@ function Residencal() {
     const features = [
         {
             icon: experienceIcon,
-            text: "5+ Years of Experience With Pan-India Presence",
+            text: "5+ Years of Experience With Central-India Presence",
         },
         {
             icon: emiIcon,
@@ -134,7 +134,7 @@ function Residencal() {
             name: "Vinay Vajpei",
             location: "Bhopal, Madhya Pradesh",
             feedback:
-                "Miraj Solar  installed 3kW system on my house in Hyderabad. I used to pay ₹ 2,500-3,000 before solar, and last month I paid only ₹ 300! Their after-sales is also very quick & reliable.",
+                "Miraj Solar  installed 3kW system on my house in Bhopal. I used to pay ₹ 2,500-3,000 before solar, and last month I paid only ₹ 300! Their after-sales is also very quick & reliable.",
         },
     ];
 
@@ -192,7 +192,7 @@ function Residencal() {
                     <div className="loan-card">
                         <FaClipboardCheck className="icon" />
                         <h4>Loan Approval</h4>
-                        <h4>Within 3 Minutes</h4>
+                        <h4>Within 30 Minutes</h4>
                         <p> Rapid and efficient loan evaluation, with decisions made in just 3 minutes, streamlining your path to solar energy. </p>
 
                     </div>

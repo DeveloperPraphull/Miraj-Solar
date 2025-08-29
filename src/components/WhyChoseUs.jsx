@@ -12,7 +12,7 @@ const WhyChooseUs = () => {
   const features = [
     {
       icon: experienceIcon,
-      text: "5+ Years of Experience With Pan-India Presence",
+      text: "5+ Years of Experience With Central-India Presence",
     },
     {
       icon: emiIcon,

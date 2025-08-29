@@ -32,7 +32,7 @@ const loanOptions = [
     {
         icon: <FaClipboardCheck className="icon" />,
         title1: "Loan Approval",
-        title2: "Within 3 Minutes",
+        title2: "Within 30 Minutes",
         description: "Rapid and efficient loan evaluation, with decisions made in just 3 minutes, streamlining your path to solar energy."
     }
 ];
@@ -50,7 +50,7 @@ const LoanCard = ({ icon, title1, title2, description }) => (
 const features = [
     {
         icon: experienceIcon,
-        text: "5+ Years of Experience With Pan-India Presence",
+        text: "5+ Years of Experience With Central-India Presence",
     },
     {
         icon: emiIcon,
@@ -88,7 +88,7 @@ const testimonials = [
         name: "Vinay Vajpei",
         location: "Bhopal, Madhya Pradesh",
         feedback:
-            "Freyr Energy installed 3kW system on my house in Hyderabad. I used to pay ₹ 2,500-3,000 before solar, and last month I paid only ₹ 300! Their after-sales is also very quick & reliable.",
+            "Freyr Energy installed 3kW system on my house in Bhopal. I used to pay ₹ 2,500-3,000 before solar, and last month I paid only ₹ 300! Their after-sales is also very quick & reliable.",
     },
 ];
 
